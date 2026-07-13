@@ -1,0 +1,6 @@
+.obsidian/
+
+# Private business docs — source of truth for local/Claude use only, not public
+BUSINESS.md
+CONTENT.md
+CLAUDE.md

@@ -136,6 +136,14 @@ By day I'm a Solutions Engineer at [Pendo](https://pendo.io), running technical 
 
 <br>
 
+## Also — I help companies with AI
+
+Outside of Pendo, I consult and build under my own name — Caleb Love, Sydney. If you need someone to make AI actually work for your business (strategy, building agents, integrations, or just an outside technical read on what's real vs. hype), that's what I do.
+
+→ [caleb-love.com](https://caleb-love.com)
+
+<br>
+
 ## Let's talk
 
 Always up for a conversation about agent infrastructure, evals, or what enterprise AI actually looks like once the demo is over.
