@@ -2,13 +2,12 @@
 
 <p align="center">
   <strong>Building infrastructure for autonomous AI agents</strong><br>
-  Solutions Engineer · Sydney, Australia
+  Solutions Engineer
 </p>
 
 <p align="center">
   <a href="https://caleb-love.com">caleb-love.com</a> ·
-  <a href="https://linkedin.com/in/caleb-love">LinkedIn</a> ·
-  <a href="mailto:30075010+caleb-love@users.noreply.github.com">30075010+caleb-love@users.noreply.github.com</a>
+  <a href="https://linkedin.com/in/caleb-love">LinkedIn</a>
 </p>
 
 ---
@@ -138,7 +137,7 @@ By day I'm a Solutions Engineer at [Pendo](https://pendo.io), running technical 
 
 ## Also — I help companies with AI
 
-Outside of Pendo, I consult and build under my own name — Caleb Love, Sydney. If you need someone to make AI actually work for your business (strategy, building agents, integrations, or just an outside technical read on what's real vs. hype), that's what I do.
+Outside of Pendo, I consult and build under my own name — Caleb Love. If you need someone to make AI actually work for your business (strategy, building agents, integrations, or just an outside technical read on what's real vs. hype), that's what I do.
 
 → [caleb-love.com](https://caleb-love.com)
 
@@ -149,7 +148,6 @@ Outside of Pendo, I consult and build under my own name — Caleb Love, Sydney. 
 Always up for a conversation about agent infrastructure, evals, or what enterprise AI actually looks like once the demo is over.
 
 <p>
-  <a href="mailto:30075010+caleb-love@users.noreply.github.com"><img src="https://img.shields.io/badge/Email-private-email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://linkedin.com/in/caleb-love"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://caleb-love.com"><img src="https://img.shields.io/badge/Website-caleb--love.com-000000?style=flat&logo=safari&logoColor=white" alt="Website"></a>
 </p>
