@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21">
+<title>Example trace of an agent run, with the failed step in red</title>
+<text x="0" y="30" fill="#f0f6fc" font-weight="600">Agent run</text>
+<rect x="236" y="12" width="404" height="24" fill="#656c76"/>
+<text x="22" y="74" fill="#f0f6fc">Plan the task</text>
+<rect x="236" y="56" width="78" height="24" fill="#656c76"/>
+<text x="22" y="118" fill="#f0f6fc">Search documents</text>
+<rect x="317" y="100" width="110" height="24" fill="#656c76"/>
+<text x="22" y="162" fill="#f0f6fc">Read contract</text>
+<rect x="430" y="144" width="66" height="24" fill="#656c76"/>
+<text x="22" y="206" fill="#f85149" font-weight="600">Check the answer</text>
+<rect x="499" y="188" width="141" height="24" fill="#f85149"/>
+<text x="640" y="250" text-anchor="end" fill="#f85149">Failed: cited the wrong clause</text></svg>
