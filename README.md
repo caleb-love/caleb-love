@@ -36,10 +36,6 @@ It works with LangGraph, CrewAI, OpenAI Agents SDK, Claude Agent SDK and OpenTel
 
 TypeScript, Python, Node.js, Fastify, PostgreSQL, Redis, Next.js, React, Claude, LangGraph and MCP.
 
-## Open source
-
-I fixed a [command injection vulnerability in Dex](https://github.com/davekilleen/dex/pull/37), a personal knowledge system that runs on Claude.
-
 ## Get in touch
 
 I'm always up for a chat about agents, evaluation and enterprise AI. Find me on [LinkedIn](https://linkedin.com/in/caleb-love) or at [caleb-love.com](https://caleb-love.com).
