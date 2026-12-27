@@ -6,12 +6,14 @@ Outside work I build tools that help people see what AI agents are doing, and fi
 
 ## Foxhound
 
+<p>
 <a href="https://foxhound.caleb-love.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/agent-trace-dark.svg">
-    <img src="assets/agent-trace-light.svg" width="640" alt="Example trace of an agent run with four steps. The last step, Check the answer, failed because it cited the wrong clause.">
+    <img src="assets/agent-trace-light.svg" width="640" alt="Example trace of an agent run with four steps. The last step, Write the answer, failed because it cited the wrong source.">
   </picture>
 </a>
+</p>
 
 I built [Foxhound](https://foxhound.caleb-love.com) for teams running AI agents in production. When a run fails, it shows you the step that broke.
 

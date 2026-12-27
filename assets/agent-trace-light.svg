@@ -6,8 +6,8 @@
 <rect x="236" y="56" width="78" height="24" fill="#afb8c1"/>
 <text x="22" y="118" fill="#1f2328">Search documents</text>
 <rect x="317" y="100" width="110" height="24" fill="#afb8c1"/>
-<text x="22" y="162" fill="#1f2328">Read contract</text>
+<text x="22" y="162" fill="#1f2328">Read sources</text>
 <rect x="430" y="144" width="66" height="24" fill="#afb8c1"/>
-<text x="22" y="206" fill="#cf222e" font-weight="600">Check the answer</text>
+<text x="22" y="206" fill="#cf222e" font-weight="600">Write the answer</text>
 <rect x="499" y="188" width="141" height="24" fill="#cf222e"/>
-<text x="640" y="250" text-anchor="end" fill="#cf222e">Failed: cited the wrong clause</text></svg>
+<text x="640" y="250" text-anchor="end" fill="#cf222e">Failed: cited the wrong source</text></svg>
